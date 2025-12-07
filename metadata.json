@@ -1,0 +1,7 @@
+{
+  "name": "RefundOps AI",
+  "description": "Voice-first AI agent for customer support operations, featuring refund intent detection, sentiment analysis, and automated call intelligence reporting.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
